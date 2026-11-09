@@ -27,7 +27,7 @@ from the project concept art in art/concepts/sun/sun_design.jpg (project-owned).
 | Oren seed lantern | [Quaternius Fantasy Props MegaKit](https://quaternius.com/packs/fantasypropsmegakit.html), `fantasy/Lantern_Wall`; wall bracket removed, bark/moss recolour and authored emissive seed | Quaternius CC0; authored edits project-owned | `assets/characters/oren/seed_lantern.glb` |
 | Eight hero portraits | Rendered locally from the v2 skins with the project painterly material and lighting | Project-owned renders of the credited models | `assets/characters/<id>/portrait.webp`, 512×512 |
 
-Runtime assets are in `assets/characters/`; uncompressed sources and generation work remain in `~/sunhaul-tools/work/`.
+Runtime assets are in `assets/characters/`; uncompressed sources and generation work remain in `~/tests/game_contest/workspace/tools/work/`.
 
 ### V7 spring-rig test
 - `characters/sera_v7/`: BlueGua **Vix**, supplied free FBX/texture package `Vix/Vix/Sources/Vix.fbx` from the V7 local body library. Original creator terms apply; the downloaded package did not include a licence text. Used for the explicitly authorised local V7 test, before SUNHAUL design wrapping. Artist rig and skin weights retained; disconnected scarf ornaments removed. Motion comes from the existing shared Mixamo library above.
